@@ -26,6 +26,7 @@ _List any open questions or assumptions that may influence any decisions made as
 1. _Provide a brief summary of the solution._
 1. _Define the high-level design (flow charts, box diagrams, etc.)._
 1. _Define the low level design (data models, APIs, etc.)._
+1. _Describe any alternative approaches, technologies, etc. that were considered as part of the design.
 
 ***
 

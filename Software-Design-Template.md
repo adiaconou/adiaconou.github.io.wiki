@@ -1,4 +1,4 @@
-_This is a bare bones template for writing Software Design Documents. This template should help ensure that the most important information and decisions are captured and evaluated as part of the software design process._
+_This is a bare bones template for writing Software Design documents. This template should help ensure that the most important information and decisions are captured and evaluated as part of the software design process._
 
 ***
 

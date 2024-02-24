@@ -13,6 +13,7 @@ Helpful reference for some ideas: https://www.linkedin.com/pulse/how-structure-g
 ## Q&A
 _A subset of these questions can be used depending on whether it's a formal career discussion or a 1-1._
 
+1. Self-scoring burnout (1-10 or RED | YELLOW | GREEN)
 1. What aspects of your current role do you find most fulfilling or motivating?
 1. Are you growing in ways you’re happy about right now?
 1. What skills or competencies would you like to develop or improve?

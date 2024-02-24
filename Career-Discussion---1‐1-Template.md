@@ -1,4 +1,4 @@
-_This starter template can used for conducting periodic career discussions with employees. A copy of this can be created and used as a shared document with the employee. Include references to related company documents like Role Guidelines as context for the employee._
+_This starter template can used for conducting periodic career discussions or more in-depth 1-1s with employees. A copy of this can be created and used as a shared document with the employee. Include references to related company documents like Role Guidelines as context for the employee._
 
 ***
 ## Agenda
@@ -25,3 +25,6 @@ _Notes from growth discussion_
 _Set two goals max. Ensure goals are discrete - there must be a clear 'definition of done' and success can be easily qualified or quantified._
 
 [SMART Goal Framework](https://www.atlassian.com/blog/productivity/how-to-write-smart-goals)
+
+
+Helpful reference for some ideas: https://www.linkedin.com/pulse/how-structure-great-11-conversation-brad-porter-ve2xc

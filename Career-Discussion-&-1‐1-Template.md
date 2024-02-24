@@ -19,7 +19,7 @@ _A subset of these questions can be used depending on whether it's a formal care
 1. What skills or competencies would you like to develop or improve?
 1. What do you feel are current barriers to your career growth?
 1. Anything Surprising (Good/Bad/Otherwise?)?
-1. Company wide areas for improvement/feedback, Feedback for me?
+1. Company wide areas for improvement/feedback, feedback for me?
 
 ***
 

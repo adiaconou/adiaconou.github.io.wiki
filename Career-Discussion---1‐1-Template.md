@@ -34,5 +34,7 @@ _Set two goals max. Ensure goals are discrete - there must be a clear 'definitio
 
 [SMART Goal Framework](https://www.atlassian.com/blog/productivity/how-to-write-smart-goals)
 
+***
+
 ## Meeting Notes
 _Keep notes from the meeting. Make a new copy of this template each time._

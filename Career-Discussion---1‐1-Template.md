@@ -11,15 +11,21 @@ Helpful reference for some ideas: https://www.linkedin.com/pulse/how-structure-g
 ***
 
 ## Q&A
+_A subset of these questions can be used depending on whether it's a formal career discussion or a 1-1._
+
 1. What aspects of your current role do you find most fulfilling or motivating?
+1. Are you growing in ways you’re happy about right now?
 1. What skills or competencies would you like to develop or improve?
 1. What do you feel are current barriers to your career growth?
+1. Anything Surprising (Good/Bad/Otherwise?)?
+1. Company wide areas for improvement/feedback, Feedback for me?
+
 ...
 
 ***
 
-## Growth Discussion
-_Notes from growth discussion_
+## Coaching & Feedback
+_Prepare some coaching/feedback points beforehand. Use this as an opportunity to give the employee regular feedback, both positive and for growth. Regular positive feedback helps build trust and makes coaching conversations_
 
 ***
 
@@ -27,3 +33,6 @@ _Notes from growth discussion_
 _Set two goals max. Ensure goals are discrete - there must be a clear 'definition of done' and success can be easily qualified or quantified._
 
 [SMART Goal Framework](https://www.atlassian.com/blog/productivity/how-to-write-smart-goals)
+
+## Meeting Notes
+_Keep notes from the meeting. Make a new copy of this template each time._

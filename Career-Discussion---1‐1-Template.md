@@ -20,8 +20,6 @@ _A subset of these questions can be used depending on whether it's a formal care
 1. Anything Surprising (Good/Bad/Otherwise?)?
 1. Company wide areas for improvement/feedback, Feedback for me?
 
-...
-
 ***
 
 ## Coaching & Feedback

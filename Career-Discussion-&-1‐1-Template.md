@@ -1,5 +1,7 @@
 _This starter template can used for conducting periodic career discussions or more in-depth 1-1s with employees. A copy of this can be created and used as a shared document with the employee. Include references to related company documents like Role Guidelines as context for the employee._
 
+_For career discussions, context should be set before the meeting so both manager and employee can prepare. Let the employee know what the agenda will be and what they should do to prepare._
+
 Helpful reference for some ideas: https://www.linkedin.com/pulse/how-structure-great-11-conversation-brad-porter-ve2xc
 
 ***

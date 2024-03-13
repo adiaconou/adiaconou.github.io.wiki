@@ -5,7 +5,7 @@ A good decision making framework will help teams minimize uncertainty when makin
 * A way to capture and track information during the decision making process. Information can include discussion notes and other context that is important to not forget.
 
 ### What are considered 'important' decisions?
-* Decisions that are difficult to reverse later on (one-way doors). It's much cheaper to spend more time getting the decision right than trying to undo it later if it's wrong.
-* Decisions that, if made incorrectly, will have high customer impact or business costs, even if reversing them later isn't difficult. For example, doing something that compromises customer trust, even if only briefly, could have long lasting effects.
+* Decisions that are difficult to reverse later on (one-way doors). It's cheaper to spend time getting the decision right than trying to undo it later if wrong.
+* Decisions that, if made incorrectly, will have high customer impact or business costs, even if reversing them later isn't difficult. For example, doing something that compromises customer trust can have long lasting effects.
 
 Some helpful frameworks: https://www.lennysnewsletter.com/p/my-favorite-decision-making-frameworks

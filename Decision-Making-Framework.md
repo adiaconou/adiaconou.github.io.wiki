@@ -1,6 +1,6 @@
 A good decision making framework will help teams minimize uncertainty when making **important decisions** under information and/or time constraints. Some key attributes of a good framework include:
 * A single individual responsible for driving the decision. _This person should be responsible for pushing the process forward. Getting the right people together, communicating out, keeping notes, etc._
-* A single individual with the authority to make the decision. _In most cases, consensus should not be required to reach a decision. Waiting for consensus can paralyze a team. In the event that there is not consensus, there needs to be an individual with high judgement and enough context in the domain who can make a sound decision by synthesizing the available information, including input from others._
+* A single individual with the authority to make the decision. _In most cases, consensus should not be required to make decisions. Consensus-based decision making will create a bottleneck for the business without adding value._
 * Minimizes the number of people involved in making the decision to those who have context necessary to facilitate the decision. _Every additional person added to the decision making process increases the decision making difficulty exponentially._
 * A way to capture and track information during the decision making process. Information can include discussion notes and other context that is important to not forget.
 

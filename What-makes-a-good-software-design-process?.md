@@ -1,6 +1,6 @@
 _This is a living document._
 
-What are attributes of a good design process?
+**What are attributes of a good design process?**
 
 * It increases a team's _value-added_ feature velocity _over time_. Good designs should help minimize the amount of non-value added engineering effort (unnecessary features, technical decisions that require unanticipated re-work, etc.).
 * It strikes the right balance of time spent between decision making and execution. More time is spent on decisions that are high impact or difficult to reverse.
@@ -11,7 +11,7 @@ What are attributes of a good design process?
 * There's a mechanism in place to ensure the effectiveness of the process is revisited on a regular basis, and changes are made when necessary to improve efficiency or outcomes.
 * One project, one owner. There is a single individual responsible for and accountable to driving the design from beginning to end.
 
-What are attributes of a bad design process?
+**What are attributes of a bad design process?**
 * Too many people involved or decisions always made by consensus.
 * Poorly written product/technical artifacts indicating a lack of standards and accountability, leading to bad outcomes.
 * Frequently not enough time or too much time spent analyzing and making decisions.

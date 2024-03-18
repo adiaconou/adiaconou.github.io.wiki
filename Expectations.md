@@ -1,3 +1,5 @@
+_This page is a draft / work in progress_
+
 This is an attempt to capture a set of clear and concise expectations for individuals on my teams.
 
 * If your manager asks you to take on a new task, and you feel like you can't take it on at the moment for any reason, tell them. Trust that your manager isn't overloading you on purpose, and can help re-align your priorities if need be.

@@ -17,4 +17,5 @@ Use frameworks to help establish conventions that facilitate problem solving.
 
 # Other Musings
 * [What are the attributes of a good design process?](https://github.com/adiaconou/adiaconou.github.io/wiki/What-makes-a-good-software-design-process%3F)
-* My expectations
+* [My expectations](https://github.com/adiaconou/adiaconou.github.io/wiki/Expectations)
+* Values

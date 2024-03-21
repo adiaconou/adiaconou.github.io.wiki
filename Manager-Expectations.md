@@ -5,7 +5,7 @@ This page is an attempt to capture a general set of reasonable expectations, reg
 ### Communication Expectations
 These will help with one of two things: (1) give the manager an opportunity to help the individual in situations the manager might not be aware of, and/or (2) help keep the manager informed of things that might impact the manager.
 
-When to proactively communicate to your manager:
+Let your manager know when...
 * If your priorities are unclear.
 * If you think you might be unable to meet a prior commitment. Transparency builds trust.
 * If you are being asked to take on more than you can handle at a given moment. Your manager may be unaware of your bandwidth constraints, and should help you prioritize the most important tasks.

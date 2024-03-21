@@ -27,7 +27,7 @@ The decision maker(s) are responsible for synthesizing all of the information ga
 ![image](https://github.com/adiaconou/adiaconou.github.io/assets/1545748/394ecfaa-38dc-4447-a90a-889d2bb2ac2a)
 
 ### **How should the decision maker(s) be chosen?**
-Ray Dalio has a great model for this called [believability weighted decision making](https://www.principles.com/principles/633d5d13-8610-425f-ad62-cd62347d9165/). tldr; choose decision makers who (1) have repeatedly and successfully accomplished the thing in question, and (2) have demonstrated that they can logically explain the cause-effect relationships behind their conclusions. Do not choose decision makers simply based on authority.
+Ray Dalio has a great model for this called [believability weighted decision making](https://www.principles.com/principles/633d5d13-8610-425f-ad62-cd62347d9165/). tldr; choose decision makers who _"(1) have repeatedly and successfully accomplished the thing in question, and (2) have demonstrated that they can logically explain the cause-effect relationships behind their conclusions. Do not choose decision makers simply based on authority."_
 
 ### **How many input providers should there be?**
 Input providers are people who are involved in helping influence the decision. This group should be kept as small as possible while involving individuals who have the necessary experience and domain expertise to help ensure the right decision gets made. Keep this group to no more than 6-8 people. Any more than that and it will become counterproductive.

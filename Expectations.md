@@ -11,4 +11,3 @@ When to proactively communicate to your manager:
 * If you are being asked to take on more than you can handle at a given moment. Your manager may be unaware of your bandwidth constraints, and should help you prioritize the most important tasks.
 * If you feel the need to make a sacrifice or tradeoff (due to time constraints or other pressures) that you feel is bad for the customer or team.
 * If you're making a decision that impacts your manager, or could be considered high-risk, and that your manager might be unaware of.
-* If you feel your manager is making an unreasonable or non-value added request.

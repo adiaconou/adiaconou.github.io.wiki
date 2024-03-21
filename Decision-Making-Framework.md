@@ -22,7 +22,7 @@ High-risk decisions have long term implications or are difficult to unwind if wr
 * Choice - choosing a single option among a set of possibilities (vendor selection)
 
 ### **How many decision makers should there be?**
-The decision maker(s) are responsible for synthesizing all of the information gathered during the decision making process and making the decision. A single person with decision making authority is preferrable, but for the highest risk decisions, having multiple people can help minimize the downside risk.
+The decision maker(s) are responsible for synthesizing all of the information gathered during the decision making process and have authority over the decision. A single person with decision making authority is preferable, but for the highest risk decisions, having multiple people can help minimize the downside risk.
 
 ![image](https://github.com/adiaconou/adiaconou.github.io/assets/1545748/394ecfaa-38dc-4447-a90a-889d2bb2ac2a)
 

@@ -9,7 +9,7 @@ Let your manager know if...
 * you believe you've been given the wrong priorities.
 * you believe you might be unable to meet a prior commitment.
 * you are asked to do something you cannot commit to without impacting higher priorities. Your manager may be unaware of your bandwidth constraints and should enable you to focus on the highest priority.
-* you feel pressure to lower your or your team's standards on a deliverable due to time constraints or other pressures.
+* you feel pressure to lower your or your team's standards on a deliverable due to time constraints or other externalities.
 * you're making a decision that your manager might not otherwise be aware of and is high risk or could impact them.
 
 Some useful insights from Meta's CTO, Andrew Bosworth: https://youtu.be/_XqDB2Upr3s?t=801.

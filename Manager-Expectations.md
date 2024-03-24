@@ -13,6 +13,6 @@ Ask your manager for help if...
 
 Keep your manager informed if...
 * you're making a decision that your manager might not otherwise be aware of through normal mechanisms and is high risk or could impact them.
-* <wip>
+* _wip_
 
 Some useful insights from Meta's CTO, Andrew Bosworth: https://youtu.be/_XqDB2Upr3s?t=801.

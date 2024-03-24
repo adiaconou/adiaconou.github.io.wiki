@@ -2,7 +2,7 @@ This is my attempt to capture a general set of reasonable - but usually unwritte
 
 ### Communication
 
-These will help with one of two things: (1) _[Leverage your leaders](https://youtu.be/_XqDB2Upr3s?t=801)_. Give your manager an opportunity to help, and/or (2) proactively communicate important information to your manager. Don't be a black box!
+These will help with one of two things: (1) _[Leverage your leaders](https://youtu.be/_XqDB2Upr3s?t=801)_. Give your manager an opportunity to help, and/or (2) proactively communicate important information to your manager. Transparency builds trust. Don't be a black box!
 
 Let your manager know if...
 * your priorities are unclear.

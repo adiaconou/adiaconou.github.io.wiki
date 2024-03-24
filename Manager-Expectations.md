@@ -12,4 +12,4 @@ Let your manager know if...
 * you feel pressure to lower your or your team's standards on a deliverable due to time constraints or other pressures.
 * you're making a decision that your manager might not otherwise be aware of and is high risk or could impact them.
 
-Some useful insights from Meta's COE, Andrew Bosworth: https://youtu.be/_XqDB2Upr3s?t=801.
+Some useful insights from Meta's CTO, Andrew Bosworth: https://youtu.be/_XqDB2Upr3s?t=801.

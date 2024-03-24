@@ -6,8 +6,8 @@ These will help with one of two things: (1) _[Leverage your leaders](https://you
 
 Let your manager know if...
 * your priorities are unclear.
-* you feel something your manager is expecting you to do should be reprioritized.
-* you think you might be unable to meet a prior commitment. Transparency builds trust.
-* you are being asked to take on more than you can reasonably commit to at a given moment. Your manager may be unaware of your bandwidth constraints, and should help you prioritize the most important tasks.
-* you feel the need to make a sacrifice or tradeoff (due to time constraints or other pressures) that you feel is bad for the customer or team.
-* you're making a decision that impacts your manager, or could be considered high-risk, and that your manager might be unaware of.
+* you believe you've been given the wrong priorities.
+* you believe you might be unable to meet a prior commitment. Transparency builds trust.
+* you are asked to do something you cannot commit to without impacting higher priorities. Your manager may be unaware of your bandwidth constraints and should enable you to focus on the highest priority.
+* you feel pressure to lower your or your team's standards on a deliverable due to time constraints or other pressures.
+* you're making a decision that your manager might not otherwise be aware of and is high risk or could impact them.

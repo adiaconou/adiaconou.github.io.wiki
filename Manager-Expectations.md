@@ -1,10 +1,8 @@
-_This page is a work in progress_
-
-This page is an attempt to capture a general set of reasonable - but usually unwritten - expectations, regardless of role, that an individual should anticipate from their manager.
+This is my attempt to capture a general set of reasonable - but usually unwritten - expectations, regardless of role, that an individual should anticipate from their manager.
 
 ### Communication Expectations
 
-These will help with one of two things: (1) _[Leverage your leaders](https://youtu.be/_XqDB2Upr3s?t=801)_. Give your manager an opportunity to help in situations your manager might not be aware of, and/or (2) proactively keep your manager informed of things that might impact them.
+These will help with one of two things: (1) _[Leverage your leaders](https://youtu.be/_XqDB2Upr3s?t=801)_. Give your manager an opportunity to help, and/or (2) proactively communicate important information to your manager.
 
 Let your manager know if...
 * your priorities are unclear.

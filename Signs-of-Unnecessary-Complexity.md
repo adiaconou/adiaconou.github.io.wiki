@@ -34,7 +34,7 @@ Don't over-engineer solutions.
 
 _**Requirements written without a clear customer use-case (e.g. "The user must be able to do X..." So that?**_
 
-Stakeholders will often say they want X, Y and Z, and may even give reasons that, on the surface, are compelling. But if it's unclear how X, Y and Z impact the end user or customer, there's a good chance that the value-add will be minimal relative to the effort. Always challenge these requirements.
+Stakeholders will often say they want X, Y and Z, but the underlying customer need is not clear or easy to intuit. These types of requirements tend to bloat the scope of projects, and with a little bit of inspection, can be eliminated or pushed out.
 
 ***
 

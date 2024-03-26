@@ -4,13 +4,13 @@
 
 _**The solution is not intuitive or is difficult to reason about**_
 
-These types of solutions tend to be prone to mistakes when it comes time to implement. At best, they are brittle and complicated to maintain without tribal or deep domain knowledge. The next person who has to interact with it will be left holding the bag.
+These types of solutions tend to be prone to mistakes when it comes time to implement. They are also brittle and difficult to maintain without tribal or deep domain knowledge, with future updates being difficult to make safely.
 
 ***
 
 _**The solution is simple, but increases the complexity of the system in which it is implemented (even just a little bit)**_
 
-These are some of the most insidious changes because this is how entropy is introduced into systems. Seemingly innocuous changes that are easy to implement, give quick wins, but add little bits of complexity here and there are the death-by-a-thousand-cuts of otherwise well architected systems. It takes a great deal of discipline within a team to avoid this behavior.
+These are some of the most insidious changes because they quietly introduce entropy into systems. Seemingly innocuous changes that are easy to implement, give quick wins, but add little bits of complexity here and there that lead to death-by-a-thousand-cuts of otherwise well architected systems. It takes a great deal of discipline within a team to avoid this trap.
 
 ***
 

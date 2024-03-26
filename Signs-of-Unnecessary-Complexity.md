@@ -1,18 +1,36 @@
-Signs that a solution to a problem might be too complex...
-**The solution is not intuitive or is difficult to reason about**
-These types of solutions tend to be prone to error when it comes time to implement. At best, these types of solutions are brittle and complicated to maintain without tribal or deep domain knowledge.
+### Signs that a solution to a problem might be too complex...
 
-**The solution is simple, but increases the complexity of the system in which it is implemented (even just a little bit)**
+***
+
+_**The solution is not intuitive or is difficult to reason about**_
+
+These types of solutions tend to be prone to error when it comes time to implement. At best, they are brittle and complicated to maintain without tribal or deep domain knowledge and the next person who has to interact with it will be left holding the bag.
+
+***
+
+_**The solution is simple, but increases the complexity of the system in which it is implemented (even just a little bit)**_
+
 These are some of the most insidious changes because this is how entropy is introduced into systems. Seemingly innocuous changes that are easy to implement, give quick wins, but add little bits of complexity here and there are the deathy-by-a-thousand-cuts of otherwise well architected systems.
 
-**High effort-to-value ratio - the effort to implement the solution is disproportionate to the value in solving the problem**
+***
+
+_**High effort-to-value ratio - the effort to implement the solution is disproportionate to the value in solving the problem**_
+
 What tends to happen is we initially perceive there to be a straight forward solution to what, at the time, seems like an important problem. Once we iron out the details, the solution turns out to be much more effort than we expected, but we've anchored ourselves on solving the problem. The opportunity cost can be very high if we don't revisit our assumptions of the importance of the problem, or have a clear understanding of the impact of solving the problem.
  
-**The solution cannot be easily tested**
+***
+
+_**The solution cannot be easily tested**_
+
 Things that are difficult to test are difficult to maintain and tend to break a lot. Sometimes it takes more work, or even just more thought, to build something that is testable, but usually it's worth it.
 
-**The solution optimizes for things that don't address specific requirements **
+***
+
+_**The solution optimizes for things that don't address specific requirements **_
+
 Don't over-engineer solutions.
+
+***
 
 **Requirements written without a clear customer use-case (e.g. "The user must be able to do X..." So that?**
 Stakeholders will often say they want X, Y and Z, and may even give reasons that, on the surface, are compelling. But if it's unclear how X, Y and Z impact the end user or customer, there's a good chance that the value-add will be minimal relative to the effort.

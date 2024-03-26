@@ -10,7 +10,7 @@ These types of solutions tend to be prone to error when it comes time to impleme
 
 _**The solution is simple, but increases the complexity of the system in which it is implemented (even just a little bit)**_
 
-These are some of the most insidious changes because this is how entropy is introduced into systems. Seemingly innocuous changes that are easy to implement, give quick wins, but add little bits of complexity here and there are the deathy-by-a-thousand-cuts of otherwise well architected systems.
+These are some of the most insidious changes because this is how entropy is introduced into systems. Seemingly innocuous changes that are easy to implement, give quick wins, but add little bits of complexity here and there are the deathy-by-a-thousand-cuts of otherwise well architected systems. It takes a great deal of discipline within a team to avoid this behavior.
 
 ***
 

@@ -16,7 +16,7 @@ These are some of the most insidious changes because they quietly introduce entr
 
 _**High effort-to-value ratio - the effort to implement the solution is disproportionate to the value in solving the problem**_
 
-What tends to happen is we initially perceive there to be a straight forward solution to what, at the time, seems like an important problem. Once we iron out the details, the solution turns out to be much more effort than we expected, but we've anchored ourselves on solving the problem. The opportunity cost can be very high if we don't revisit our assumptions of the importance of the problem, or have a clear understanding of the impact of solving the problem.
+We initially perceive there to be a straight forward solution to what, at the time, seems like an important problem. Once we iron out the details, the solution turns out to be much more effort than we expected, but we've anchored ourselves on solving the problem. The opportunity cost can be very high if we don't revisit our assumptions of the importance of the problem, or have a clear understanding of the impact of solving the problem.
  
 ***
 

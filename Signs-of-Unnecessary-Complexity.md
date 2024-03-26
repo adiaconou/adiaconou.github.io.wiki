@@ -1,0 +1,9 @@
+Signs that a solution to a problem might be too complex...
+* The solution is not intuitive or is difficult to reason about
+* High effort-to-value ratio - the effort to solve the problem is disproportionate to the value in solving the problem
+* The solution cannot be easily tested or measured
+* The solution optimizes for performance or other dimensions that don't address specific requirements 
+* Requirements written without a clear customer use-case (e.g. "The user must be able to do X..." So that?
+* ...?
+
+If you recognize any of these patterns, it should be a signal to step back and ask yourself (or your team) "Can I/we simplify this?"

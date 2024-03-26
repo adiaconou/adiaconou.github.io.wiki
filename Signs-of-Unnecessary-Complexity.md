@@ -34,7 +34,7 @@ Don't over-engineer solutions.
 
 _**Requirements written without a clear customer use-case (e.g. "The user must be able to do X..." So that?**_
 
-Stakeholders will often say they want X, Y and Z, but the underlying customer need is not clear or easy to intuit. These types of requirements tend to bloat the scope of projects, and with a little bit of inspection, can be eliminated or pushed out.
+Stakeholders will often say they want X, Y and Z, without a clear or easy to intuit customer need. These types of requirements tend to bloat the scope of projects, and with a little bit of inspection, can be eliminated or pushed out.
 
 ***
 

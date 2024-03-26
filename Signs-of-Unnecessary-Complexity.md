@@ -26,16 +26,16 @@ Things that are difficult to test are difficult to maintain and tend to break a 
 
 ***
 
-_**The solution optimizes for things that don't address specific requirements **_
+_**The solution optimizes for things that don't address specific requirements**_
 
 Don't over-engineer solutions.
 
 ***
 
-**Requirements written without a clear customer use-case (e.g. "The user must be able to do X..." So that?**
-Stakeholders will often say they want X, Y and Z, and may even give reasons that, on the surface, are compelling. But if it's unclear how X, Y and Z impact the end user or customer, there's a good chance that the value-add will be minimal relative to the effort.
+_**Requirements written without a clear customer use-case (e.g. "The user must be able to do X..." So that?**_
 
+Stakeholders will often say they want X, Y and Z, and may even give reasons that, on the surface, are compelling. But if it's unclear how X, Y and Z impact the end user or customer, there's a good chance that the value-add will be minimal relative to the effort. Always challenge these requirements.
 
-
+***
 
 If you recognize any of these patterns, it should be a signal to step back and ask yourself (or your team) "Can I/we simplify this?" More often than not the answer should either be "Yes" or "This problem isn't worth solving."

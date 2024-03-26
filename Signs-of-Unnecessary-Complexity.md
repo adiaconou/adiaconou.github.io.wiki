@@ -22,7 +22,7 @@ What tends to happen is we initially perceive there to be a straight forward sol
 
 _**The solution cannot be easily tested**_
 
-Things that are difficult to test are difficult to maintain and tend to break a lot. Sometimes it takes more work, or even just more thought, to build something that is testable, but usually it's worth it.
+Things that are difficult to test are difficult to maintain and tend to break a lot. Sometimes it takes just a little more thought or effort to make something easily testable.
 
 ***
 

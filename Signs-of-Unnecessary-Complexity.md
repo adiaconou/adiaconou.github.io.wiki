@@ -4,7 +4,7 @@
 
 _**The solution is not intuitive or is difficult to reason about**_
 
-These types of solutions tend to be prone to error when it comes time to implement. At best, they are brittle and complicated to maintain without tribal or deep domain knowledge. The next person who has to interact with it will be left holding the bag.
+These types of solutions tend to be prone to mistakes when it comes time to implement. At best, they are brittle and complicated to maintain without tribal or deep domain knowledge. The next person who has to interact with it will be left holding the bag.
 
 ***
 

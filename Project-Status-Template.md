@@ -1,0 +1,4 @@
+Project status documents provide a single source of truth for projects a team has in flight and upcoming, along with important context for each of those projects. This is useful for upwards communication to leadership, or outwards communication to stakeholders. Status updates should be used to preempt questions that leaders or stakeholders will have about project status and priority. In addition, these updates should surface new information that leadership or stakeholders should be aware of or can help with. A good status document should be low effort to maintain and minimizes the amount of time the owner has to spend communicating project details.
+
+
+[Google Doc - Project Status Template](https://docs.google.com/document/d/1NWcdeierXyLtY10P2PLA-HxftHk1t9mS51V3Fw-ngBI/)

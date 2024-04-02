@@ -1,6 +1,6 @@
 Project status documents -
 * A single up-to-date source of truth for projects a team has in flight and upcoming. 
-* Facilitate efficient upwards communication to leadership, or outwards communication to stakeholders. 
+* Facilitates efficient upwards communication to leadership, or outwards communication to stakeholders. 
 * Should be used to preempt questions that leaders or stakeholders will have about project status and priority. 
 * Should surface new information that leadership or stakeholders should be aware of or can help with. 
 * Should be low effort to maintain and minimize the amount of time the owner has to spend communicating project details.

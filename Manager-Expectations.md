@@ -18,6 +18,6 @@ Keep your manager informed if...
 Some useful insights from Meta's CTO, Andrew Bosworth: https://youtu.be/_XqDB2Upr3s?t=801.
 
 ### Prioritization
-* Do not commit your team to work without understanding and being comfortable with the justification for the work, and can clearly explain the justification to the person doing the work.
+* Do not commit your team to prioritizing work from stakeholder requests without understanding the justification for the work and ensuring that the justification for the priority passes muster. Ensure you can clearly explain the value and why its a priority to the person doing the work.
   * BAD: _"We need to add use-case X to the project scope because Product Manager Joe said it is important."_ 
   * GOOD: _"We need to add use-case X to the project scope because without it, 60% of our users are blocked from doing Y which will block them from doing their job"_

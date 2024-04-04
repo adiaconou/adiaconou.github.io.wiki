@@ -20,4 +20,4 @@ Some useful insights from Meta's CTO, Andrew Bosworth: https://youtu.be/_XqDB2Up
 ### Prioritization
 * Do not commit your team to work without understanding the justification for it and can explain it to the person doing the work. 
   * BAD: _"We need to add use-case X to the project scope because Product Manager Joe said it is important."_ 
-  * GOOD: _"We need to add use-case X to the project scope because without it, 60% of our customers are blocked from doing Y and it is creating trust issues."_
+  * GOOD: _"We need to add use-case X to the project scope because without it, 60% of our users are blocked from doing Y which will block them from doing their job"_

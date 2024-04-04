@@ -20,4 +20,4 @@ Some useful insights from Meta's CTO, Andrew Bosworth: https://youtu.be/_XqDB2Up
 ### Prioritization
 * Do not commit your team to prioritizing work from stakeholder requests without understanding the justification for the work and ensuring that the justification for the priority passes muster. You must be able to articulate the business value and why its a priority to the person doing the work.
   * BAD: _"We need to add use-case X to the project scope because Product Manager Joe said it is important."_ 
-  * GOOD: _"We need to add use-case X to the project scope because without it, 60% of our users are blocked from doing Y which will block them from doing their job"_
+  * GOOD: _"We need to add use-case X to the project scope because without it, 60% of our users are blocked from doing Y which will have a material risk on adoption"_

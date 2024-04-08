@@ -7,5 +7,6 @@ Getting up to speed when leading a new team...<work in progress>
    * Dependencies
    * Resource constraints
 1. Get a handle on business challenges the team is responsible for. Ensure the biggest business problems that the team is responsible for solving are well understood.
+1. Learn what the team views as the next highest impact opportunities in the domain.
 
 ...

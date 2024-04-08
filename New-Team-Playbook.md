@@ -1,7 +1,7 @@
 Getting up to speed in a new domain...<work in progress>
 
 1. Get a handle on org goals and in-flight/upcoming work. Ensure immediate team goals with higher levels of visibility are executing well and the team focused on their highest priorities.
-   * Milestones
+   * Key milestones
    * Input / output metrics (measure of success)
    * Risks
    * Dependencies

@@ -1,4 +1,17 @@
-Getting up to speed in a new domain...<work in progress>
+Getting up to speed in a new domain...
+
+1. What are the team's organizational goals tracked by leadership?
+1. What are the core business metrics that the team uses to measure success?
+1. What are the high priority in-flight and upcoming projects designed to achieve these goals?
+   * Status
+   * Milestones
+   * Risks
+   * Dependencies
+   * Metrics (input & output)
+1. Is the team focused on the highest priorities?
+1. What are the key challenges the team is responsible for solving for the business?
+
+***
 
 1. Get a handle on org goals and in-flight/upcoming major deliverables. Ensure immediate team goals with higher levels of visibility are executing well and the team focused on their highest priorities.
    * **Key milestones.** Identify the next set of milestones, their delivery dates, whether the team is on track, and what has to happen to achieve those milestones.

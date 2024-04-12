@@ -16,11 +16,11 @@ When there is lack of clarity around a high-risk decision.
 How a decision should be made is determined not only by the difficulty of reversing it but also by its potential positive impact (the risk/reward ratio). The overall importance of a decision has three dimensions:
 
 * Resource investment for executing and undoing the decision (people, money, time)
-* Impact of a positive outcome (how big can it be?)=
+* Impact of a positive outcome (how big can it be?)
 * Impact of a negative outcome (how bad can it be?)
 
 ### **What are considered 'high risk' decisions?**
-High-risk decisions have long term implications or are difficult to unwind if wrong. 
+High-risk decisions have long term implications (good or bad) or are difficult to unwind if wrong. 
 
 > Type 1 decisions are not reversible, and you have to be very careful making them.
 

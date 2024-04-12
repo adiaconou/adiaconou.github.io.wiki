@@ -12,7 +12,7 @@ Use templates to help make operational mechanisms more easily repeatable and to 
 ***
 
 Mechanisms
-* Planning
+* [Planning](https://github.com/adiaconou/adiaconou.github.io/wiki/Planning-Mechanisms)
 
 ***
 

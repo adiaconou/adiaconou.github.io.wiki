@@ -7,7 +7,7 @@ This is a collection of useful engineering management resources.
 Use templates to help make operational mechanisms more easily repeatable and to ensure consistency and quality of information captured across individuals and teams.
 * [Software Design Document](https://github.com/adiaconou/adiaconou.github.io/wiki/Software-Design-Template)
 * [Career Discussion | 1-1](https://github.com/adiaconou/adiaconou.github.io/wiki/Career-Discussion-Template)
-* [Project Status](https://github.com/adiaconou/adiaconou.github.io/wiki/Project-Status-Template)
+* [Team Project Status](https://github.com/adiaconou/adiaconou.github.io/wiki/Project-Status-Template)
 * [Monthly Business Review](https://github.com/adiaconou/adiaconou.github.io/wiki/Monthly-Business-Review)
 
 ***

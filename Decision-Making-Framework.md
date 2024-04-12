@@ -33,4 +33,6 @@ Ray Dalio has a great model for this called [believability weighted decision mak
 Input providers are people who are involved in helping influence the decision. This group should be kept as small as possible while involving individuals who have the necessary experience and domain expertise to help ensure the right decision gets made. Keep this group to no more than 6-8 people. Any more than that and it will become counterproductive.
 
 
-Some helpful frameworks: https://www.lennysnewsletter.com/p/my-favorite-decision-making-frameworks
+Some helpful frameworks: 
+* https://www.lennysnewsletter.com/p/my-favorite-decision-making-frameworks
+* https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b

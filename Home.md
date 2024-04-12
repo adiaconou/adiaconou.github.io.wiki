@@ -8,11 +8,12 @@ Use templates to help make operational mechanisms more easily repeatable and to 
 * [Software Design Document](https://github.com/adiaconou/adiaconou.github.io/wiki/Software-Design-Template)
 * [Career Discussion | 1-1](https://github.com/adiaconou/adiaconou.github.io/wiki/Career-Discussion-Template)
 * [Project Status](https://github.com/adiaconou/adiaconou.github.io/wiki/Project-Status-Template)
+* [Monthly Business Review](https://github.com/adiaconou/adiaconou.github.io/wiki/Monthly-Business-Review)
 
 ***
 
-Mechanisms
-* [Planning](https://github.com/adiaconou/adiaconou.github.io/wiki/Planning-Mechanisms)
+# Mechanisms
+* [3-Year Plan (Planning)](https://github.com/adiaconou/adiaconou.github.io/wiki/Planning-Mechanisms)
 
 ***
 

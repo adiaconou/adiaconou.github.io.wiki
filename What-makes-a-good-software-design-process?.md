@@ -27,7 +27,7 @@
 * Difficult-to-reverse decisions that impact the team (or teams) get made unilaterally or without input from groups impacted by the decision
 
 **What are outcomes of a bad design process?**
-* Developers wasting time implementing features that add little or no customer value because requirements were not properly vetted or incorrect assumptions about the problem
+* Developers wasting time implementing features that add little or no customer value because requirements were not properly vetted or incorrect assumptions were made about the problem
 * Low feature velocity over time because the tradeoffs of important technical decisions are not considered or properly evaluated
 * Missed deadlines for reasons like missed requirements, critical pieces of ambiguity left to be handled at execution time (e.g. dependency management) that unexpectedly blow up project scope, etc.
 * Slow progress due to analysis paralysis, consensus building, ineffective communication, etc.

@@ -1,3 +1,5 @@
+## Good Design
+
 **What are attributes of a good design process?**
 
 * Requires design owner to understand and articulate the business problem
@@ -12,13 +14,16 @@
 * Resolves project dependencies up front and not at execution time
 * One project, one owner. A single individual is responsible for driving the design
 
-
 **What are outcomes of a good design process?**
 * Increased feature velocity _over time_
 * Delivering on time with high quality
 * Delivering solutions that solve a real user/customer problem
 * Less technical debt
 * Improved technical skills of design owners
+
+***
+
+## Bad Design
 
 **What are attributes of a bad design process?**
 * Too many people involved

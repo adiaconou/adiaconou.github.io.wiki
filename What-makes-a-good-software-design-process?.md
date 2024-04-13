@@ -3,12 +3,14 @@
 * Requires design owner to understand and articulate the business problem
 * Strikes effective balance of time spent between decision making and execution. Minimal time spent on low risk decisions, more time is spent on high risk decisions
 * Feedback is solicited and iterated on quickly
+* Recognition of which open questions or pending decisions are not blockers to moving on to execution
 * Prioritizes the consideration and evaluation of tradeoffs of important decisions
 * Designed with the size and maturity of an engineering organization in mind
 * Adaptable to the scope and complexity of the problem. Process is as lightweight as possible for the situation
 * Facilitates collaboration and problem solving across teams and roles
 * Repeatable. Repeatability produces consistency
 * One project, one owner. A single individual is responsible for driving the design
+
 
 **What are outcomes of a good design process?**
 * Increased feature velocity _over time_
@@ -25,6 +27,7 @@
 * High risk / high impact decisions are hastily made
 * Lack of urgency to move forward (e.g. allowing calendar conflicts to delay progress)
 * Difficult-to-reverse decisions that impact the team (or teams) get made unilaterally or without input from groups impacted by the decision
+* Team not able to recognize when it's ok to move forward with execution even though there are still open questions
 
 **What are outcomes of a bad design process?**
 * Developers wasting time implementing features that add little or no customer value because requirements were not properly vetted or incorrect assumptions were made about the problem

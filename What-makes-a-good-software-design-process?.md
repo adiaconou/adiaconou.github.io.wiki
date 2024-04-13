@@ -1,19 +1,31 @@
 **What are attributes of a good design process?**
 
 * Requires design owner to understand and articulate the business problem
-* Increases _value-added_ feature velocity _over time_. Good designs should help minimize the amount of non-value added engineering effort (unnecessary features, technical decisions that require significant re-work, etc.)
 * Strikes effective balance of time spent between decision making and execution. Minimal time spent on low risk decisions, more time is spent on high risk decisions
+* Feedback is solicited and iterated on quickly
+* Prioritizes the consideration and evaluation of tradeoffs of important decisions
 * Designed with the size and maturity of an engineering organization in mind
 * Adaptable to the scope and complexity of the problem. Process is as lightweight as possible for the situation
 * Facilitates collaboration and problem solving across teams and roles
 * Repeatable. Repeatability produces consistency
 * One project, one owner. A single individual is responsible for driving the design
 
+**What are outcomes of a good design process?**
+* Increased feature velocity _over time_
+* Less technical debt
+* Improved technical skills of design owners
+
 **What are attributes of a bad design process?**
 * Too many people involved
 * Biases too heavily towards consensus-based decision making, creating a bottleneck
-* Poorly written product/technical artifacts resulting in sub-standard product outcomes.
+* Poorly written product/technical artifacts that don't effectively communicate the problem or solution
 * Lots of time spent debating low risk / low impact decisions
 * High risk / high impact decisions are hastily made
 * Lack of urgency to move forward (e.g. allowing calendar conflicts to delay progress)
 * Difficult-to-reverse decisions that impact the team (or teams) get made unilaterally or without input from groups impacted by the decision
+
+**What are outcomes of a bad design process?**
+* Developers wasting time implementing features that add little or no customer value because requirements were not properly vetted or incorrect assumptions about the problem
+* Low feature velocity over time because the tradeoffs of important technical decisions are not considered or properly evaluated
+* Missed deadlines for reasons like missed requirements, critical pieces of ambiguity left to be handled at execution time (e.g. dependency management) that unexpectedly blow up project scope, etc.
+* Slow progress due to analysis paralysis, consensus building, ineffective communication, etc.

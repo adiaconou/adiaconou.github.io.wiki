@@ -1,5 +1,5 @@
 # Overview
-This a collection of stuff that I hope helps me be a better engineering manager. Mostly I just want to capture useful nuggets I pick up along the way so I don't forget.
+This a collection of useful (I think) nuggets that I've picked up along the way as an engineering manager, and that I don't want to forget.
 
 ***
 

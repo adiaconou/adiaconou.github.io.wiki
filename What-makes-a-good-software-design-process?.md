@@ -18,4 +18,4 @@ _This is a living document._
 * Lots of time spent debating low risk / low impact decisions
 * High risk / high impact decisions are hastily made
 * Lack of urgency to move forward (e.g. allowing calendar conflicts to delay progress)
-* Decisions that impact the team (or teams) get made unilaterally or without input from groups impacted by the decision
+* Difficult-to-reverse decisions that impact the team (or teams) get made unilaterally or without input from groups impacted by the decision

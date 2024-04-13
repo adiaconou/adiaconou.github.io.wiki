@@ -2,7 +2,7 @@ _This is a living document._
 
 **What are attributes of a good design process?**
 
-* Requires tech owner to understand and articulate the business problem
+* Requires design owner to understand and articulate the business problem
 * Increases _value-added_ feature velocity _over time_. Good designs should help minimize the amount of non-value added engineering effort (unnecessary features, technical decisions that require significant re-work, etc.)
 * Strikes effective balance of time spent between decision making and execution. Minimal time spent on low risk decisions, more time is spent on high risk decisions
 * Designed with the size and maturity of an engineering organization in mind

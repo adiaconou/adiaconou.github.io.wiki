@@ -14,6 +14,7 @@ Use templates to help make operational mechanisms more easily repeatable and to 
 
 # Mechanisms
 * [3-Year Plan (Planning)](https://github.com/adiaconou/adiaconou.github.io/wiki/Planning-Mechanisms)
+* [Delegation](https://github.com/adiaconou/adiaconou.github.io/wiki/Delegating-Effectively)
 
 ***
 

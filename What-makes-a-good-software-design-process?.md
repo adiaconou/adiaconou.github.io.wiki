@@ -1,5 +1,3 @@
-_This is a living document._
-
 **What are attributes of a good design process?**
 
 * Requires design owner to understand and articulate the business problem

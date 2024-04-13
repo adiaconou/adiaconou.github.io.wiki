@@ -9,6 +9,7 @@
 * Adaptable to the scope and complexity of the problem. Process is as lightweight as possible for the situation
 * Facilitates collaboration and problem solving across teams and roles
 * Repeatable. Repeatability produces consistency
+* Resolves project dependencies up front and not at execution time
 * One project, one owner. A single individual is responsible for driving the design
 
 

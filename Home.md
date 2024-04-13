@@ -1,5 +1,5 @@
 # Overview
-This is a collection of useful engineering management resources.
+This a collection of stuff that I hope helps me be a better engineering manager.
 
 ***
 

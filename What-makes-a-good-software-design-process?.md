@@ -12,6 +12,8 @@
 
 **What are outcomes of a good design process?**
 * Increased feature velocity _over time_
+* Delivering on time with high quality
+* Delivering solutions that solve a real user/customer problem
 * Less technical debt
 * Improved technical skills of design owners
 

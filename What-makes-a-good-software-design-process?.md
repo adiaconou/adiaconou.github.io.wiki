@@ -2,7 +2,7 @@
 
 **What are attributes of a good design process?**
 
-* Requires design owner to understand and articulate the business problem
+* Requires design owner and participants to understand and articulate the business problem
 * Strikes effective balance of time spent between decision making and execution. Minimal time spent on low risk decisions, more time is spent on high risk decisions
 * Feedback is solicited and iterated on quickly
 * Recognition of which open questions or pending decisions are not blockers to moving on to execution

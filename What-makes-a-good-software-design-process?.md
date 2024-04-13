@@ -29,6 +29,8 @@
 * Lack of urgency to move forward (e.g. allowing calendar conflicts to delay progress)
 * Difficult-to-reverse decisions that impact the team (or teams) get made unilaterally or without input from groups impacted by the decision
 * Team not able to recognize when it's ok to move forward with execution even though there are still open questions
+* Requirements / user stories taken at face value from product owner with little or no discussion between engineering team and product
+* Engineers don't fully understand the business problem or how the requirements solve the problem before designing the solution
 
 **What are outcomes of a bad design process?**
 * Developers wasting time implementing features that add little or no customer value because requirements were not properly vetted or incorrect assumptions were made about the problem

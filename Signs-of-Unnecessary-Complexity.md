@@ -4,7 +4,7 @@
 
 _**The solution is not intuitive or is difficult to reason about**_
 
-These types of solutions tend to be prone to mistakes when it comes time to implement. They are brittle and difficult to maintain without tribal or deep domain knowledge. Future updates are difficult to make safely.
+These types of solutions are difficult to implement and test. They are brittle and a challenge to maintain without tribal knowledge. Adding new capabilities in the future is difficult without introducing regressions, and often end up being completely re-written once the tribal knowledge is gone.
 
 ***
 

@@ -18,7 +18,7 @@ _Some prioritization guidelines I've cherry-picked from Amazon's manager trainin
 * Stay focused on the must-have features first - nice-to-have features bloat projects
 * The hard part is identifying which are must-have and which are nice-to-have - **question every requirement!!**
 
-**Function > interface **
+**Function > interface**
 * Give higher priority to things that don't work than to things that don't look good or are difficult to use
 
 ## Prioritization Frameworks

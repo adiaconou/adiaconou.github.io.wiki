@@ -1,6 +1,6 @@
 _Some prioritization guidelines I've cherry-picked from Amazon's manager training_
 
-### Prioritization Guidelines
+## Prioritization Guidelines
 
 **Long term > short term**
 * Focus on tasks that generate long term value without sacrificing the short-term
@@ -21,8 +21,17 @@ _Some prioritization guidelines I've cherry-picked from Amazon's manager trainin
 **Function > interface **
 * Give higher priority to things that don't work than to things that don't look good or are difficult to use
 
+## Prioritization Frameworks
+
 ### Urgent/Important Matrix
 1. Urgent, important: Do it immediately
 1. Not urgent, but important: Prioritize it
 1. Urgent, but not important: Wait or delegate
 1. Not urgent, not important: Get rid of it
+
+### Cost/Benefit Analysis
+1. Low cost, high benefit: Do it immediately
+1. High cost, high benefit: High priority
+1. Low cost, low benefit: Low priority
+1. High cost, low benefit: Review necessity (avoid!)
+

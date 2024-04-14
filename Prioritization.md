@@ -12,7 +12,7 @@ _Some prioritization guidelines I've cherry-picked from Amazon's manager trainin
 * Prototypes/proof-of-value are exceptions
 
 **Automated solution > manual solution**
-* Manual solutions should be stepping stones to automation when they can't be avoided because they rarely scale well
+* Manual solutions should only be stepping stones to automation
 
 **Must-have feature > nice-to-have feature**
 * Stay focused on the must-have features first - nice-to-have features bloat projects

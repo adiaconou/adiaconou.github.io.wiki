@@ -4,7 +4,7 @@
 
 _**The solution is not intuitive or is difficult to reason about**_
 
-These types of solutions are difficult to implement and test. They are brittle and a challenge to maintain without tribal knowledge. Adding new capabilities in the future is difficult without introducing regressions, and often end up being completely re-written once the tribal knowledge is gone.
+Sometimes this is due to poor design, and others it is the nature of the problem. Unintuitive solutions are difficult to implement and test. They are brittle and a challenge to maintain without tribal knowledge. Adding new capabilities in the future is difficult without introducing regressions, and often have to be completely re-written once the tribal knowledge is gone.
 
 ***
 

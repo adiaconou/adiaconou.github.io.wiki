@@ -22,7 +22,7 @@ Use templates to help make operational mechanisms more easily repeatable and to 
 # Frameworks
 Use frameworks to help establish conventions that facilitate problem solving.
 * [Decision Making](https://github.com/adiaconou/adiaconou.github.io/wiki/Decision-Making-Framework)
-* Goal Setting
+* [Prioritization](https://github.com/adiaconou/adiaconou.github.io/wiki/Prioritization)
 
 # Other Musings
 * [What are the attributes of a good design process?](https://github.com/adiaconou/adiaconou.github.io/wiki/What-makes-a-good-software-design-process%3F)

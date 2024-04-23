@@ -1,4 +1,4 @@
-Delegating effectively requires setting clear expectations. 
+Some helpful guidelines for delegation. The relative importance of each of these will depend on the task type and experience level of the person being delegated to. More senior/experienced people should be able to handle more ambiguity in general.
 
 * Be transparent - provide whatever relevant information you have about the reason for the request, including why it is a valuable use of their time. Don't leave the delegate wondering why they are doing the task or why it is important.
 * A successful outcome is clearly defined and discussed with the delegate. Writing down the expected outcome (e.g. a Slack message that summarizes the verbal discussion) helps avoid any ambiguity or things getting lost in translation.

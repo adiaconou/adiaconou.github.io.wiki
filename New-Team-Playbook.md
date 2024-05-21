@@ -6,7 +6,7 @@ Getting up to speed in a new domain...
 Develop a deep understanding of the answers to these questions...
 
 1. What are the key challenges we need to address in order to make progress in this domain?
-   * Ask this question to each stakeholder in 1:1s.
+   * Ask this question to each stakeholder in 1:1s. This may require some triangulation.
 1. What are the team's organizational goals tracked by leadership?
    * Do these goals align towards the key challenges?
 1. What are the core business metrics that the team uses to measure success?

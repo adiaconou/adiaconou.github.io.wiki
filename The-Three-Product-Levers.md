@@ -1,4 +1,4 @@
-### Speed v. Quality. v Scope
+### Speed v. Quality v. Scope
 
 You can only have two of the three.
 

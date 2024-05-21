@@ -29,4 +29,5 @@ Use frameworks to help establish conventions that facilitate problem solving.
 * [What are the attributes of a good design process?](https://github.com/adiaconou/adiaconou.github.io/wiki/What-makes-a-good-software-design-process%3F)
 * [What are signs of unnecessary complexity?](https://github.com/adiaconou/adiaconou.github.io/wiki/Signs-of-Unnecessary-Complexity)
 * [Manager expectations](https://github.com/adiaconou/adiaconou.github.io/wiki/Manager-Expectations)
+* [Strategy](https://github.com/adiaconou/adiaconou.github.io/wiki/Strategy)
 * Relationship between Planning and Quality

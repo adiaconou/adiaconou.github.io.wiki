@@ -4,6 +4,8 @@ This is a collection of some thoughts but mostly of copied references from a var
 
 Strategy isn't an ambitious goal, an aspiration, or a set of financial outcomes. It is a coherent plan for how you are going to apply your strengths in a leveraged way against a core challenge. -_Jag Duggal_
 
+Good strategies start with massive amounts of quantitative analysis - hard, difficult analysis that is blended with wisdom, insight and risk taking. -_Lou Gerstner_
+
 **Strategy as a choice cascade**
 
 Good strategy enables decentralized decision making and greater agency within teams lower in the organization.

@@ -1,16 +1,16 @@
 ## Project Scoping Template
 
-This template can be used as part of the OP planning process. It will allow teams to capture context about project scoping and enable transparency/reviewing of assumptions being made that may affect overall scope of the project, and ultimately help provide more accurate estimates at earlier stages of planning before LLDs are complete.
+This template can be used as part of organizational planning process. It will allow teams to capture context about project scoping and enable transparency/reviewing of assumptions being made that may affect overall scope of the project, and ultimately help provide more accurate estimates at earlier stages of planning before LLDs are complete.
 
 Guidelines:
 
-* Document title should have format of [Scoping] <Project Title> where <Project Title> aligns with project titles as they are tracked for OP planning in [Asana](https://app.asana.com/0/1207668719608705/1207678367272757).
+* Document title should have format of [Scoping] <Project Title> where <Project Title> aligns with project titles as they are tracked in other project management tools.
 * One scoping document for each project that will provide details about how we reached our scoping estimates.
 * Having a technical design is not a pre-requisite for this. However, in order to scope the project, some assumptions will have to be made about the design. This doc should capture what those assumptions are.
 
 ## Project Artifacts
 
-Provide links to all existing project artifacts, including Asana pages, BRDs, etc.
+Provide links to all existing project artifacts, including any requirements docs, problem statements, etc.
 
 ## Scope Breakdown
 

@@ -29,6 +29,14 @@ Example:
     * Low estimate: 16w
     * High estimate: 26w
 
-## Unknowns
+## Risks, Assumptions & Unknowns
 
-List any known unknowns or big areas of uncertainty that may impact the scope.
+What big risks are there, or what big assumptions are we making that if they turn out a different way could materially impact the scope of this project?
+
+## Dependencies
+
+List each external team that has to do work in order for this project to succeed, along with the scoping of the effort from each team.
+
+## Milestones
+
+Best effort to provide high-level project milestones (dates not required)

@@ -6,7 +6,7 @@ This a collection of useful (I think) nuggets that I've picked up along the way 
 # Templates
 Use templates to help make operational mechanisms more easily repeatable and to ensure consistency and quality of information captured across individuals and teams.
 * [Software Design Document](https://github.com/adiaconou/adiaconou.github.io/wiki/Software-Design-Template)
-* [API Design Document](https://docs.google.com/document/d/1tMg2AhwCCkqFkZgp_18-T3UFJnG7kxK0N-9hJZR6oZU/)
+* [API Design Document](https://github.com/adiaconou/adiaconou.github.io/wiki/%5BTemplate%5D-API-Design)
 * [Career Discussion | 1-1](https://github.com/adiaconou/adiaconou.github.io/wiki/Career-Discussion-Template)
 * [Team Project Status](https://github.com/adiaconou/adiaconou.github.io/wiki/Project-Status-Template)
 * [Project Scoping](https://github.com/adiaconou/adiaconou.github.io/wiki/Project-Scoping-Template)

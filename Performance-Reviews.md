@@ -1,7 +1,7 @@
 # Kelley’s Followership Model
 [A Fresh Look at Followership: A Model for Matching Followership and Leadership Styles](https://www.researchgate.net/publication/252457195_A_Fresh_Look_at_Followership_A_Model_for_Matching_Followership_and_Leadership_Styles)
 
-Robert E. Kelley’s model is one of the most commonly cited frameworks for distinguishing between different types of followers or employees based on two dimensions:
+Robert Kelley's model is helpful for distinguishing between different types of employees based on these two dimensions:
 
 _**Level of Critical Thinking** – Do they think independently and critically question what’s going on, or do they simply follow instructions?_
 
